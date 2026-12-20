@@ -1,0 +1,20 @@
+{
+  "name": "callsheet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "mongodb": "^7.1.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "web-push": "^3.6.7"
+  },
+  "engines": { "node": ">=20" }
+}
